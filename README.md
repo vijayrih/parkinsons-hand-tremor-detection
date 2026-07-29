@@ -39,6 +39,11 @@ The CNN-LSTM model was evaluated using 5-fold cross-validation.
 
 The model achieved its best performance using a batch size of 5 and demonstrated reliable classification across different tremor severity levels.
 
+### Confusion matrix
+From the confusion matrix, it can be observed that the model has successfully classified all of the instances correctly. The model shows strong performance in distinguishing between different levels of tremor severity, which is crucial for accurate hand tremor detection and classification.
+
+![Alt Text](https://github.com/vijayrih/parkinsons-hand-tremor-detection/blob/main/Screenshots/Confusion%20matrix.png)
+
 ## Technologies Used
 - Python
 - PyTorch
